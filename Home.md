@@ -2,21 +2,25 @@ Every org needs someplace that people can come to search for information.
 
 To learn about [Software Automation in a Polyglot Stack](https://gotochgo.com/2018/sessions/458), we recommend reading about:
 
+## Overview
+
 [our Seamap](seamap)
 
 [the Sociotechnical System](sociotechnical-system)
 
-Automation:
+## Automation
 
 Benefits of Automation
 
-Polyglot:
+## Polyglot
 
 Levels of Impact
 
+Reasons to add a language
+
 [Language System API](https://github.com/saiaps/language-system-api/blob/master/README.md)
 
-Together:
+## Together
 
 README-driven development
 
