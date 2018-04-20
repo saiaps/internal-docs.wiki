@@ -6,4 +6,18 @@ To learn about [Software Automation in a Polyglot Stack](https://gotochgo.com/20
 
 [the Sociotechnical System](sociotechnical-system)
 
+Automation:
+
+Benefits of Automation
+
+Polyglot:
+
+Levels of Impact
+
 [Language System API](https://github.com/saiaps/language-system-api/blob/master/README.md)
+
+Together:
+
+README-driven development
+
+Case of the docs
