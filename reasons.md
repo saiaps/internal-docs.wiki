@@ -88,4 +88,4 @@ A new programming language comes with freedom. Goodbye, internal libraries writt
 
 And this comes with responsibility, to build most of that back up around your new language. All that complexity is there for reasons, and most of those reasons come around again.
 
-Take this as an opportunity to define what a requirements a language system has at your organization. Build the [Language System API]().
+Take this as an opportunity to define what a requirements a language system has at your organization. Build the [Language System API](https://github.com/saiaps/language-system-api/blob/master/README.md).
