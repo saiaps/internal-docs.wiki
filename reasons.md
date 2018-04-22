@@ -48,10 +48,44 @@ People want to work in modern languages.
 
 Bringing in a more recent programming language can change existing people. It also changes the kind of people who join your organization.
 
--  recruiting
+-  recruiting. Forget about "how many" -- what kind of people do you want to hire?
+-  retention. Developer experience matters
 
 What other effects does it have on the people in the organization?
 
--  divides people more strongly into categories
 -  adds obstacles to troubleshooting
+-  divides people more strongly into categories
 
+At best, divisions can be a positive, if you're aiming for modularity and drawing these boundaries at architectural seams. Conway's Law can go both ways: changing tech can change communication boundaries in the organization, although not in ways that are easy to predict.
+
+At worst, people hate the new language because it makes them feel stupid. When you have years of experience with one system, you've built up knowledge and context and speed. Switching to a new one throws much of this away. After a decade in the JVM, moving to Node is trivial at first and then repeatedly, unexpectedly painful. How do I get a thread dump? Which of these twenty libraries is any good?
+
+If your goal is to edify yourself, then add the new language in the lower-risk portions of the technical system: personal or team-level automations. Internal tooling is lower-cost and lower-risk.
+
+If your goal is to improve your experience, consider creating custom automation (in a language of your choice) around the existing language system.
+
+## To meet constraints
+
+Sometimes you really are trying to solve something new to the company -- or under new constraints.
+
+Platforms the app needs to run on. Less frequent deployments (mobile), or more frequent. Privacy restrictions. Verification needs (can a bug kill a person?). Incredibly high uptime.
+
+This lets you attach a business value to introducing the new language. How much is it really worth to meet that constraint?
+
+## To break constraints
+
+Other times, the current software was built to meet constraints that don't apply to what you're building. 
+
+Stripe is extremely careful about backwards compatibility, which constrains framework upgrades. Internal services don't need to meet that.
+
+At Atomist, we used to have a "you write a program, we run it" design, so we ran on the JVM with sandboxing. Once we switched to "you write it, you run it, it calls our service" then many options were open to us. We threw away the internal DSL, stopped using Scala, and moved all our automations to TypeScript. 
+
+More subtly, constraints can be introduced as tools, as enhancements, as process.
+
+If I did write an internal tool in Ruby in Stripe, and chose not to use the internal library that limited the version of a framework, that raised eyebrows. And it threw off the expectations of people who were used to using those libraries; it made my code violate expectations.
+
+A new programming language comes with freedom. Goodbye, internal libraries written by other people. Hello, functions written by me! Goodbye, "best practices" that are ten years out of date. Goodbye, elaborate hierarchical build configuration. This is an opportunity to break away from standards and infrastructure that slow you down or hold you back.
+
+And this comes with responsibility, to build most of that back up around your new language. All that complexity is there for reasons, and most of those reasons come around again.
+
+Take this as an opportunity to define what a requirements a language system has at your organization. Build the [Language System API]().
