@@ -4,24 +4,56 @@ To learn about [Software Automation in a Polyglot Stack](https://gotochgo.com/20
 
 ## Overview
 
-[our Seamap](seamap)
+Why are we here? and how do we think about this problem?
 
-[the Sociotechnical System](sociotechnical-system)
+### [our Seamap](seamap)
+
+medium: felt; ?
+
+- [ ] make more felt bits
+- [ ] take pictures
+- [ ] make a presentation
+
+### [the Sociotechnical System](sociotechnical-system)
+
+Medium: watercolor pencil and string; keynote
+
+- [ ] extract slides
+- [ ] add a few
 
 ## Automation
 
-Benefits of Automation
+### Benefits of Automation
+
+Medium: borrowed SVG; keynote
+
+- [ ] extract presentation
+- [ ] customize
 
 ## Polyglot
 
-[Levels of Impact](https://prezi.com/p/y2tbkzqq7r14/)
+### [Levels of Impact](https://prezi.com/p/y2tbkzqq7r14/)
 
-Reasons to add a language
+Medium: scented gel crayon; Prezi
 
-[Language System API](https://github.com/saiaps/language-system-api/blob/master/README.md)
+- [ ] fill out prezi
+
+### Reasons to add a language
+
+- [ ] make it
+
+### [Language System API](https://github.com/saiaps/language-system-api/blob/master/README.md)
+
+- [ ] make an art
 
 ## Together
 
-README-driven development
+### README-driven development
 
-Case of the docs
+- [ ] make it
+
+### Case of the docs
+
+Medium: TypeScript and Slack; demo
+
+- [ ] make it work 
