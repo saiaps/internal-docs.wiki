@@ -40,7 +40,7 @@ Medium: scented gel crayon; Prezi
 
 ### [Reasons to add a language](reasons)
 
-- [ ] make it
+- [ ] make an art
 
 ### [Language System API](https://github.com/saiaps/language-system-api/blob/master/README.md)
 
