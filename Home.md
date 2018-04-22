@@ -6,7 +6,7 @@ To learn about [Software Automation in a Polyglot Stack](https://gotochgo.com/20
 
 Why are we here? and how do we think about this problem?
 
-### [our Seamap](seamap)
+### [our Seamap](Seamap:-objectives,-goals,-necessary-states,-and-actions)
 
 medium: felt; ?
 
