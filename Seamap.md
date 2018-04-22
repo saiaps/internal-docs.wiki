@@ -1,4 +1,4 @@
-# Why
+# Seamap: objectives, goals, necessary states, and actions
 
 We're talking about software automation in a polyglot stack. For what purpose? Why software automation? Why a polyglot stack?
 
