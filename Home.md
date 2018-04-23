@@ -1,4 +1,6 @@
-Every org needs someplace that people can come to search for information.
+![title slide](https://raw.githubusercontent.com/saiaps/internal-docs/master/images/intro-slide.jpg)
+
+This session is implemented in several microsessions.
 
 To learn about [Software Automation in a Polyglot Stack](https://gotochgo.com/2018/sessions/458), we recommend reading about:
 
