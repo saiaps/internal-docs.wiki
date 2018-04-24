@@ -4,52 +4,37 @@ This session is implemented in several microsessions.
 
 To learn about [Software Automation in a Polyglot Stack](https://gotochgo.com/2018/sessions/458), we recommend reading about:
 
-## Overview
-
-Why are we here? and how do we think about this problem?
-
 ### Motivation: [our Seamap](https://github.com/saiaps/seamaps)
 
-medium: felt; keynote. (I tried to use Google Slides but I just can't, I need offline access and keynote is so much better)
+medium: felt; keynote. 
 
-- [ ] make a presentation
-
-### Theory: [the Sociotechnical System](sociotechnical-system)
-
-Medium: watercolor pencil and string; keynote
-
-- [ ] finish the high-level slide
-
-## Polyglot
+- [ ] push up the PDF
 
 ### [Levels of Impact](https://prezi.com/p/y2tbkzqq7r14/)
 
 Medium: scented gel crayon; Prezi
 
-- [ ] fill out prezi
+### [Mental Models](sociotechnical-system)
 
-### [Reasons to add a language](reasons)
+Medium: watercolor pencil and string; keynote
 
-- [ ] make an art
-
-### [Language System API](https://github.com/saiaps/language-system-api/blob/master/README.md)
-
-- [ ] make an art
-
-## Automation
+- [ ] finish the high-level slide
+- [ ] add link to blog post
 
 ### Benefits of Automation
 
 Medium: borrowed SVG; keynote
 
-## Together
+- [ ] push up PDF
 
-### README-driven development
+### [Reasons to add a language](reasons)
 
-- [ ] make it
+Medium: Paper53 on iPad with Apple Pencil
 
-### Case of the docs
+- [ ] export and upload PDF
 
-Medium: TypeScript and Slack; demo
+### [Language System API](https://github.com/saiaps/language-system-api/blob/master/README.md)
 
-- [ ] make it work 
+Medium: README
+
+- [ ] add pictures
