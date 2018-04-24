@@ -21,7 +21,7 @@ Medium: watercolor pencil and string; keynote
 - [ ] finish the high-level slide
 - [ ] add link to blog post
 
-### Benefits of Automation
+### [Benefits of Automation](https://github.com/saiaps/benefits-of-automation/blob/master/README.md)
 
 Medium: borrowed SVG; keynote
 
