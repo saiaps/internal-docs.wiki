@@ -8,7 +8,7 @@ To learn about [Software Automation in a Polyglot Stack](https://gotochgo.com/20
 
 Why are we here? and how do we think about this problem?
 
-### Motivation: [our Seamap](Seamap)
+### Motivation: [our Seamap](https://github.com/saiaps/seamap)
 
 medium: felt; keynote. (I tried to use Google Slides but I just can't, I need offline access and keynote is so much better)
 
