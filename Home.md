@@ -27,14 +27,18 @@ Medium: borrowed SVG; keynote
 
 - [ ] push up PDF
 
-### [Reasons to add a language](https://github.com/saiaps/reasons-for-polyglot/blob/master/README.md)
+## [Reasons to add a language](https://github.com/saiaps/reasons-for-polyglot/blob/master/README.md)
 
 Medium: Paper53 on iPad with Apple Pencil
 
 - [ ] export and upload PDF
 
-### [Language System API](https://github.com/saiaps/language-system-api/blob/master/README.md)
+## [Language System API](https://github.com/saiaps/language-system-api/blob/master/README.md)
 
 Medium: README
 
 - [ ] add pictures
+
+### Seamap of this talk
+
+![title slide](https://raw.githubusercontent.com/saiaps/internal-docs/master/images/seamap-outline.jpg)
