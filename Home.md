@@ -8,29 +8,17 @@ To learn about [Software Automation in a Polyglot Stack](https://gotochgo.com/20
 
 Why are we here? and how do we think about this problem?
 
-### [our Seamap](Seamap)
+### Motivation: [our Seamap](Seamap)
 
-medium: felt; ?
+medium: felt; keynote. (I tried to use Google Slides but I just can't, I need offline access and keynote is so much better)
 
-- [ ] make more felt bits
-- [ ] take pictures
 - [ ] make a presentation
 
-### [the Sociotechnical System](sociotechnical-system)
+### Theory: [the Sociotechnical System](sociotechnical-system)
 
 Medium: watercolor pencil and string; keynote
 
-- [ ] extract slides
-- [ ] add a few
-
-## Automation
-
-### Benefits of Automation
-
-Medium: borrowed SVG; keynote
-
-- [ ] extract presentation
-- [ ] customize
+- [ ] finish the high-level slide
 
 ## Polyglot
 
@@ -47,6 +35,12 @@ Medium: scented gel crayon; Prezi
 ### [Language System API](https://github.com/saiaps/language-system-api/blob/master/README.md)
 
 - [ ] make an art
+
+## Automation
+
+### Benefits of Automation
+
+Medium: borrowed SVG; keynote
 
 ## Together
 
