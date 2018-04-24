@@ -41,4 +41,4 @@ Medium: README
 
 ### Seamap of this talk
 
-![title slide](https://raw.githubusercontent.com/saiaps/internal-docs/master/images/seamap-outline.jpg)
+![title slide](https://raw.githubusercontent.com/saiaps/internal-docs/master/images/seamap-outline.png)
