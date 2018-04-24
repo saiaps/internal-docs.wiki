@@ -4,28 +4,26 @@ This session is implemented in several microsessions.
 
 To learn about [Software Automation in a Polyglot Stack](https://gotochgo.com/2018/sessions/458), we recommend reading about:
 
-### Motivation: [our Seamap](https://github.com/saiaps/seamaps)
+## Motivation: [our Seamap](https://github.com/saiaps/seamaps)
 
 medium: felt; keynote. 
 
-- [ ] push up the PDF
-
-### [Levels of Impact](https://prezi.com/p/y2tbkzqq7r14/)
+## [Levels of Risk](https://prezi.com/p/y2tbkzqq7r14/) (and impact)
 
 Medium: scented gel crayon; Prezi
 
-### [Mental Models](sociotechnical-system)
+I made a [blog post](https://blog.codeship.com/growing-tech-stack-say-no/) about this a while back if you're rather read that.
+
+## [Mental Models](https://github.com/saiaps/symmathesy-model/blob/master/README.md)
 
 Medium: watercolor pencil and string; keynote
 
 - [ ] finish the high-level slide
 - [ ] add link to blog post
 
-### [Benefits of Automation](https://github.com/saiaps/benefits-of-automation/blob/master/README.md)
+## [Benefits of Automation](https://github.com/saiaps/benefits-of-automation/blob/master/README.md)
 
 Medium: borrowed SVG; keynote
-
-- [ ] push up PDF
 
 ## [Reasons to add a language](https://github.com/saiaps/reasons-for-polyglot/blob/master/README.md)
 
