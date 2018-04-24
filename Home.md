@@ -27,7 +27,7 @@ Medium: borrowed SVG; keynote
 
 - [ ] push up PDF
 
-### [Reasons to add a language](reasons)
+### [Reasons to add a language](https://github.com/saiaps/reasons-for-polyglot/blob/master/README.md)
 
 Medium: Paper53 on iPad with Apple Pencil
 
