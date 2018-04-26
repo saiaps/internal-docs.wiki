@@ -32,7 +32,7 @@ I made a [blog post](https://blog.codeship.com/growing-tech-stack-say-no/) about
 
 ## Motivation: [our Seamap](https://github.com/saiaps/seamaps)
 
-medium: felt; keynote. 
+Medium: felt; keynote. 
 
 ## [Mental Models](https://github.com/saiaps/symmathesy-model/blob/master/README.md)
 
