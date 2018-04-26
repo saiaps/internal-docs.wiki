@@ -12,10 +12,17 @@ These are explained in detail in the theory sections toward the end. For now:
 
 ![assumptions](https://raw.githubusercontent.com/saiaps/internal-docs/master/images/assumptions.png)
 
+## [Reasons to add a language](https://github.com/saiaps/reasons-for-polyglot/blob/master/README.md)
 
-## Motivation: [our Seamap](https://github.com/saiaps/seamaps)
+Medium: Paper53 on iPad with Apple Pencil
 
-medium: felt; keynote. 
+## [Language System API](https://github.com/saiaps/language-system-api/blob/master/README.md)
+
+Medium: README
+
+## [Benefits of Automation](https://github.com/saiaps/benefits-of-automation/blob/master/README.md)
+
+Medium: borrowed SVG; keynote
 
 ## [Levels of Risk](https://prezi.com/p/y2tbkzqq7r14/) (and impact)
 
@@ -23,18 +30,15 @@ Medium: scented gel crayon; Prezi
 
 I made a [blog post](https://blog.codeship.com/growing-tech-stack-say-no/) about this a while back if you're rather read that.
 
+## Motivation: [our Seamap](https://github.com/saiaps/seamaps)
+
+medium: felt; keynote. 
+
 ## [Mental Models](https://github.com/saiaps/symmathesy-model/blob/master/README.md)
 
 Medium: watercolor pencil and string; keynote
 
-- [ ] finish the high-level slide
-- [ ] add link to blog post
-
-## [Benefits of Automation](https://github.com/saiaps/benefits-of-automation/blob/master/README.md)
-
-Medium: borrowed SVG; keynote
-
-
+This is expressed fully in [The origins of Opera and the Future of Programming](https://the-composition.com/the-origins-of-opera-and-the-future-of-programming-bcdaf8fbe960)
 
 ## [Conclusions](https://github.com/saiaps/conclusions/blob/master/README.md)
 
