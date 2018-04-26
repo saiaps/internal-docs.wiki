@@ -12,6 +12,7 @@ These are explained in detail in the theory sections toward the end. For now:
 
 ![assumptions](https://raw.githubusercontent.com/saiaps/internal-docs/master/images/assumptions.png)
 
+
 ## Motivation: [our Seamap](https://github.com/saiaps/seamaps)
 
 medium: felt; keynote. 
@@ -33,17 +34,11 @@ Medium: watercolor pencil and string; keynote
 
 Medium: borrowed SVG; keynote
 
-## [Reasons to add a language](https://github.com/saiaps/reasons-for-polyglot/blob/master/README.md)
 
-Medium: Paper53 on iPad with Apple Pencil
 
-- [ ] export and upload PDF
-
-## [Language System API](https://github.com/saiaps/language-system-api/blob/master/README.md)
+## [Conclusions](https://github.com/saiaps/conclusions/blob/master/README.md)
 
 Medium: README
-
-- [ ] add pictures
 
 ### Seamap of this talk
 
