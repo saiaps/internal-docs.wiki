@@ -1,8 +1,16 @@
 ![title slide](https://raw.githubusercontent.com/saiaps/internal-docs/master/images/intro-slide.jpg)
 
-This session is implemented in several microsessions.
+This [session](https://gotochgo.com/2018/sessions/458) is implemented in several microsessions.
 
-To learn about [Software Automation in a Polyglot Stack](https://gotochgo.com/2018/sessions/458), we recommend reading about:
+### Assumptions
+
+These are explained in detail in the theory sections toward the end. For now:
+
+* Our objective is to Operate Useful Software. (not "write code")
+* Our job is mostly exploring. We have some idea where we're aiming, but getting there is a discovery process.
+* Our team is people, software, and tools. Team is "everyone necessary for success." That includes us, the software we operate, and the myriad software tools we use to observe and control the user-facing software.
+
+![assumptions](https://raw.githubusercontent.com/saiaps/internal-docs/master/images/assumptions.png)
 
 ## Motivation: [our Seamap](https://github.com/saiaps/seamaps)
 
